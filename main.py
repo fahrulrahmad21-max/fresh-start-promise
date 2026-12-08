@@ -4,7 +4,7 @@ Writes a single 109-character sentence to /output/entry.txt.
 """
 
 ACTION = "Begin with one small promise you can keep today"
-REASON = "a fresh start is built from kept promises, not grand plans"
+REASON = "a fresh start is built from kept promises, not grand plans."
 
 LINE = ACTION + " \u2014 " + REASON
 
